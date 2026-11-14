@@ -239,6 +239,9 @@ footer{letter-spacing:.05em;font-size:9.5px;text-transform:uppercase;color:#5454
  .rchip{color:#111;font-weight:800;font-size:8.5px;letter-spacing:.6px;
    padding:2px 6px;border-radius:3px}
  .sugg{background:var(--panel);border:1px solid var(--amber);border-radius:8px;padding:12px 14px;margin:0 0 14px}
+ .sugg summary{list-style:none;cursor:pointer} .sugg summary::-webkit-details-marker{display:none}
+ .sugg summary h3::before{content:'▸';margin-right:2px} .sugg[open] summary h3::before{content:'▾'}
+ .sugg:not([open]) h3{margin:0} .sugg .slist{max-height:340px;overflow-y:auto;margin-top:8px}
  .sugg h3{margin:0 0 8px;font-size:11px;letter-spacing:1.3px;color:var(--amber);display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
  .sugg h3 span{background:#ffffff14;color:#c9d4cc;border-radius:20px;padding:1px 8px;font-size:10px}
  .sugg h3 em{font-style:normal;color:#7f8c82;font-weight:400;letter-spacing:0;font-size:11px}
