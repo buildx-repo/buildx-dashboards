@@ -1,0 +1,544 @@
+{
+  "scan": {
+    "nas": {
+      "status": "error",
+      "last_run": "2026-12-11T00:00:50",
+      "stats": {
+        "used_pct": 69.2,
+        "free_tb": 10.61,
+        "files": 73716,
+        "new24": 15,
+        "ping_ms": 1.0
+      },
+      "needs_human": [
+        "No working backup: Hyper Backup has 2 task(s) and none has completed a run. The NAS is the only copy of the footage."
+      ],
+      "message": "No working backup: Hyper Backup has 2 task(s) and none has completed a run. The NAS is the only copy of the footage."
+    },
+    "buildx": {
+      "finished": "2026-12-11 00:00",
+      "elapsed": "1 min",
+      "headline": "No new footage since the last run \u2014 index confirmed current. Deep backfill complete.",
+      "counts": {
+        "new files": "0",
+        "changed": "0",
+        "removed": "0",
+        "new GB": "0.0",
+        "clips probed": "0",
+        "transcribed": "0",
+        "backfill": "46,286/46,286"
+      },
+      "errors": []
+    },
+    "restorenow": {
+      "finished": "2026-12-10 15:47",
+      "files": 9685,
+      "av": 1557,
+      "pending": -1,
+      "errors": []
+    },
+    "reports": {
+      "bx": true,
+      "rn": false
+    }
+  },
+  "tasks": [
+    {
+      "name": "BuildX-Media-Nightly",
+      "state": "Ready",
+      "last": "2026-12-11 00:00",
+      "result": 0,
+      "next": "2026-12-12 00:00",
+      "what": "Scans the BuildX share, updates the media index, runs the NAS health check, opens this window"
+    },
+    {
+      "name": "RestoreNow-Media-Nightly",
+      "state": "Ready",
+      "last": null,
+      "result": 267011,
+      "next": "2026-12-11 01:00",
+      "what": "Scans the Restore Now share, updates its index, transcribes new clips"
+    },
+    {
+      "name": "BuildX AI Ingest",
+      "state": "Ready",
+      "last": "2026-12-10 21:46",
+      "result": 0,
+      "next": "2026-12-11 01:15",
+      "what": "Reads AI INGEST emails and files what's attached"
+    },
+    {
+      "name": "BuildX Bedrock Timelapses",
+      "state": "Ready",
+      "last": "2026-12-10 14:03",
+      "result": 0,
+      "next": "2026-12-11 09:00",
+      "what": "Requests + downloads the weekly Bedrock jobsite timelapses"
+    },
+    {
+      "name": "BuildX-Weekly-Jobtread",
+      "state": "Ready",
+      "last": "2026-12-07 07:20",
+      "result": 0,
+      "next": "2026-12-14 07:20",
+      "what": "Pulls the weekly JobTread jobsite content"
+    },
+    {
+      "name": "Claude STUDIO_PC Remote Control",
+      "state": "Running",
+      "last": "2026-12-10 15:34",
+      "result": 267009,
+      "next": null,
+      "what": "Keeps Claude reachable from your phone / other machines"
+    }
+  ],
+  "pc": {
+    "disk": {
+      "free_gb": 548,
+      "used_pct": 45.1
+    },
+    "apps": [
+      {
+        "name": "Claude",
+        "running": true
+      },
+      {
+        "name": "TeamViewer",
+        "running": true
+      },
+      {
+        "name": "Dropbox",
+        "running": true
+      }
+    ],
+    "uptime_h": 24.4
+  },
+  "remote": {
+    "remote_control": {
+      "running": true,
+      "name": "STUDIO_PC"
+    },
+    "tailscale": {
+      "installed": true,
+      "state": "Running",
+      "devices": [
+        {
+          "name": "Studio PC",
+          "os": "windows",
+          "online": true,
+          "me": false
+        },
+        {
+          "name": "iPhone",
+          "os": "iOS",
+          "online": true,
+          "me": false
+        },
+        {
+          "name": "Mac",
+          "os": "macOS",
+          "online": true,
+          "me": false
+        },
+        {
+          "name": "NAS (Synology)",
+          "os": "linux",
+          "online": true,
+          "me": false
+        }
+      ]
+    }
+  },
+  "state": {
+    "agents": [
+      {
+        "agent": "nas-media",
+        "display_name": "BuildX.ai NAS Media Agent",
+        "role": "Server - footage custodian",
+        "status": "error",
+        "last_run": "2026-12-11T00:00:50",
+        "last_result": "report built + emailed",
+        "next_run": "2026-12-12T00:00:00",
+        "message": "No working backup: Hyper Backup has 2 task(s) and none has completed a run. The NAS is the only copy of the footage.",
+        "needs_human": [
+          "No working backup: Hyper Backup has 2 task(s) and none has completed a run. The NAS is the only copy of the footage."
+        ],
+        "config": {
+          "enabled": true,
+          "schedule": "nightly, right after BuildX-Media-Nightly (00:00)",
+          "dry_run": false
+        },
+        "stats": {
+          "used_pct": 69.2,
+          "free_tb": 10.61,
+          "files": 73716,
+          "new24": 15,
+          "ping_ms": 1.0
+        },
+        "have": [
+          "[path] + laptop BuildX-Index/ (6220 files indexed)",
+          "BuildX-Media-Nightly task, Ready, runs 00:00",
+          "BuildX-Transcripts-Sync task, Ready, runs 23:30",
+          "nas_dsm.py DSM API client - LAN login verified, 918 APIs",
+          "ffmpeg for transcode + poster frames"
+        ],
+        "todo": [
+          {
+            "t": "Wrap the nightly index + DSM client behind one /buildx-nas-media skill",
+            "why": "Right now they are two unrelated scheduled tasks with no shared state",
+            "done": false
+          },
+          {
+            "t": "DRAFTED - naming convention awaiting Kevin's approval",
+            "why": "shared/conventions/naming.md + naming.json. 3 open questions in the doc. Agent cannot rename until approved.",
+            "done": true
+          },
+          {
+            "t": "Decide transcode targets (proxy codec + resolution)",
+            "why": "Undefined; affects every downstream editor task",
+            "done": false
+          },
+          {
+            "t": "Emit state/nas-media.json on every run",
+            "why": "So the Control Room and Master can see it",
+            "done": true
+          },
+          {
+            "t": "Team update message: what landed, what needs a human",
+            "why": "Kevin asked for this explicitly",
+            "done": true
+          },
+          {
+            "t": "Retired 'BuildX Transcript Sweep' + 'BuildX-Media-Backfill'",
+            "why": "Deleted 2026-08-24 on Kevin's call. XML definitions kept in [path] if either is ever needed back.",
+            "done": true
+          }
+        ]
+      },
+      {
+        "agent": "assistant-editor",
+        "display_name": "BuildX.ai Assistant Editor",
+        "role": "Premiere - cuts + deliverables",
+        "status": "not_built",
+        "last_run": null,
+        "last_result": null,
+        "next_run": null,
+        "message": "Not wired up. 6 pieces already exist, 6 to-dos to close.",
+        "needs_human": [],
+        "config": {
+          "enabled": false,
+          "schedule": null,
+          "dry_run": true
+        },
+        "stats": {},
+        "have": [
+          "Premiere MCP bridge + premiere-pro-mcp skill",
+          "Premiere-ProjectSetup (raw shoot -> organized project)",
+          "buildx-qa-shorts / buildx-shortform-editor / buildx-longform-youtube",
+          "BuildX_Subtitles, thumbnail, buildx-youtube-thumbnail",
+          "buildx-testimonial-editor (pre-edit transcript map)",
+          "Dialogue Selection Engine doctrine"
+        ],
+        "todo": [
+          {
+            "t": "Chain the existing skills into one daily run",
+            "why": "Today each is invoked by hand, one at a time",
+            "done": false
+          },
+          {
+            "t": "Define the 'new footage is ready' trigger",
+            "why": "The agent has no signal telling it to start",
+            "done": false
+          },
+          {
+            "t": "Build the daily approval package into outbox/pending-approval",
+            "why": "Kevin approves before anything ships",
+            "done": false
+          },
+          {
+            "t": "Define the handoff contract to social-scheduling",
+            "why": "What an approved cut looks like when it moves on",
+            "done": false
+          },
+          {
+            "t": "Emit state/assistant-editor.json",
+            "why": "",
+            "done": false
+          },
+          {
+            "t": "Detect a dead Premiere CEP bridge and REPORT it",
+            "why": "Otherwise the agent hangs silently instead of failing",
+            "done": false
+          }
+        ]
+      },
+      {
+        "agent": "social-scheduling",
+        "display_name": "BuildX.ai Social Media Scheduling Agent",
+        "role": "Publishing - copy + scheduling",
+        "status": "not_built",
+        "last_run": null,
+        "last_result": null,
+        "next_run": null,
+        "message": "ON HOLD - awaiting Metricool bulk-scheduling instructions. 9 to-dos, 1 closed.",
+        "needs_human": [
+          "HOLD: Kevin owes the Metricool bulk-scheduling instructions before ANY scheduling is built"
+        ],
+        "config": {
+          "enabled": false,
+          "schedule": null,
+          "dry_run": true,
+          "scheduling_enabled": false
+        },
+        "stats": {},
+        "have": [
+          "[path] - 334 mp4, transcripts, captions.md",
+          "posting-slots.json - ranked slots per platform/day, max 3/day/platform",
+          "urls.json + Top Performers / Recycling / ADS / Archive folders",
+          "Dropbox API client ([path]) - verified",
+          "meta-post / meta-analytics / meta-ads skills on live Graph API",
+          "Metricool API call pattern (working)",
+          "Scheduling Posts daily job - transcribe -> draft copy via local Ollama"
+        ],
+        "todo": [
+          {
+            "t": "WAIT for Kevin's Metricool bulk-scheduling instructions",
+            "why": "Explicit hold set 2026-08-24. Nothing scheduling-related gets built before this.",
+            "done": false
+          },
+          {
+            "t": "Pull Metricool creds local to [path]",
+            "why": "In Google Drive today - agent cannot reach them unattended",
+            "done": false
+          },
+          {
+            "t": "PUBLISH GATE DECIDED: queue it, Kevin approves the queue, never auto-post",
+            "why": "Settled 2026-08-24. Nothing reaches a public channel without an explicit approve.",
+            "done": true
+          },
+          {
+            "t": "Define what counts as COMPLETE before an item may be queued",
+            "why": "Needs video + transcript + title + description + tags (+ playlist for YouTube). Incomplete items get flagged, not guessed at.",
+            "done": false
+          },
+          {
+            "t": "BLOCKED - Build the queue via the Metricool API (bulk)",
+            "why": "Kevin is supplying a specific set of instructions for the bulk upload. Do NOT build or run any scheduling until they arrive.",
+            "done": false
+          },
+          {
+            "t": "Surface the pending queue on the Control Room with approve-all",
+            "why": "One click should clear a week - the gate must be low friction or it gets bypassed",
+            "done": false
+          },
+          {
+            "t": "Copy generation in BuildX voice, CTA always BuildX.com",
+            "why": "Standing brand rule",
+            "done": false
+          },
+          {
+            "t": "Watch [path] for newly-complete items",
+            "why": "Reuse the existing folder - do NOT start a second queue",
+            "done": false
+          },
+          {
+            "t": "Emit state/social-scheduling.json",
+            "why": "",
+            "done": false
+          }
+        ]
+      },
+      {
+        "agent": "jobtread",
+        "display_name": "BuildX.ai JobTread Agent",
+        "role": "Jobsite - source material",
+        "status": "not_built",
+        "last_run": null,
+        "last_result": null,
+        "next_run": null,
+        "message": "Not wired up. 3 pieces already exist, 4 to-dos to close.",
+        "needs_human": [],
+        "config": {
+          "enabled": false,
+          "schedule": null,
+          "dry_run": true
+        },
+        "stats": {},
+        "have": [
+          "JobTread API credentials (on Desktop)",
+          "jobtread-social skill - lead-source pipeline funnels",
+          "Weekly Jobsite Content job - Mon 7:20am crew photos -> draft carousels"
+        ],
+        "todo": [
+          {
+            "t": "Move JobTread creds to [path]",
+            "why": "Consistent with dropbox.env / meta.env / nas.env",
+            "done": false
+          },
+          {
+            "t": "Add a daily pull, not just the Monday weekly",
+            "why": "Kevin asked for daily logs too",
+            "done": false
+          },
+          {
+            "t": "Organize pulls into post-ready sets for social-scheduling",
+            "why": "Currently ends at draft carousels",
+            "done": false
+          },
+          {
+            "t": "Emit state/jobtread.json",
+            "why": "",
+            "done": true
+          }
+        ]
+      },
+      {
+        "agent": "analytics",
+        "display_name": "BuildX.ai Analytics Agent",
+        "role": "Performance - insight",
+        "status": "not_built",
+        "last_run": null,
+        "last_result": null,
+        "next_run": null,
+        "message": "Not wired up. 3 pieces already exist, 4 to-dos to close.",
+        "needs_human": [],
+        "config": {
+          "enabled": false,
+          "schedule": null,
+          "dry_run": true
+        },
+        "stats": {},
+        "have": [
+          "meta-analytics + meta-ads skills (live Graph API)",
+          "Metricool API usage pattern",
+          "buildx-ads-dashboard skill"
+        ],
+        "todo": [
+          {
+            "t": "Pull Metricool creds local",
+            "why": "Same blocker as social-scheduling",
+            "done": false
+          },
+          {
+            "t": "Define report cadence and where it lands",
+            "why": "Undecided",
+            "done": false
+          },
+          {
+            "t": "Define what qualifies as 'worth recycling'",
+            "why": "Kevin asked for recycle picks - needs a rule, not a vibe",
+            "done": false
+          },
+          {
+            "t": "Emit state/analytics.json",
+            "why": "",
+            "done": false
+          }
+        ]
+      },
+      {
+        "agent": "master",
+        "display_name": "BuildX.ai Master Agent",
+        "role": "Overseer - reads the rest",
+        "status": "not_built",
+        "last_run": null,
+        "last_result": null,
+        "next_run": null,
+        "message": "Not wired up. 3 pieces already exist, 4 to-dos to close.",
+        "needs_human": [],
+        "config": {
+          "enabled": false,
+          "schedule": null,
+          "dry_run": true
+        },
+        "stats": {},
+        "have": [
+          "Control Room hub at [address hidden]:8765, running at login",
+          "Reads all six state files already",
+          "Weekly To-Do board pattern (email-driven) to copy from"
+        ],
+        "todo": [
+          {
+            "t": "Health check: did each agent run, fail, or stall",
+            "why": "The core job",
+            "done": false
+          },
+          {
+            "t": "Roll every agent's needs_human[] into one list",
+            "why": "One place to see what is blocked",
+            "done": false
+          },
+          {
+            "t": "Weekly update + to-do email",
+            "why": "Email tone + [TAG] subject rules apply",
+            "done": false
+          },
+          {
+            "t": "Decide the alert threshold",
+            "why": "What is actually worth interrupting Kevin for",
+            "done": false
+          }
+        ]
+      },
+      {
+        "agent": "sop-agent",
+        "display_name": "BuildX SOP Agent",
+        "role": "Free Gemini (NotebookLM) Q&A bot for the team",
+        "project": true,
+        "status": "not_built",
+        "last_run": null,
+        "last_result": null,
+        "next_run": null,
+        "message": "TO DO (added 2026-12-10). The team asks a question in plain English. It answers from the BuildX SOP website and cites the page. If the SOPs don't cover it, it gives the email of the person who owns that topic.",
+        "needs_human": [
+          "Kevin: SOP site URL + full page list",
+          "Kevin: topic owners + emails for the Who to Ask sheet",
+          "Kevin: which Google account owns the notebook"
+        ],
+        "config": {
+          "enabled": false,
+          "schedule": null,
+          "dry_run": true
+        },
+        "stats": {},
+        "have": [
+          "Setup guide (2026-12-10)",
+          "Plan: Google NotebookLM (free, runs on Gemini)"
+        ],
+        "todo": [
+          {
+            "t": "Get SOP site URL + page list from Kevin",
+            "why": "Every SOP page goes in as a notebook source",
+            "done": false
+          },
+          {
+            "t": "Build the Who to Ask contact sheet (topic, owner, email)",
+            "why": "Fallback answer when the SOPs don't cover a question",
+            "done": false
+          },
+          {
+            "t": "Pick the Google account that owns the notebook",
+            "why": "Ownership and sharing live with that account",
+            "done": false
+          },
+          {
+            "t": "Create the notebook, add every SOP page + the contact sheet as sources",
+            "why": "",
+            "done": false
+          },
+          {
+            "t": "Write custom chat instructions: answer from SOPs only, cite the page, else give the owner's email",
+            "why": "",
+            "done": false
+          },
+          {
+            "t": "Make one share link for the team and test it with real questions",
+            "why": "",
+            "done": false
+          }
+        ]
+      }
+    ]
+  },
+  "generated": "2026-12-11T00:33:59-05:00"
+}
