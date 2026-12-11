@@ -111,7 +111,7 @@
         "running": true
       }
     ],
-    "uptime_h": 10.9
+    "uptime_h": 11.9
   },
   "remote": {
     "remote_control": {
@@ -131,7 +131,7 @@
         {
           "name": "iPhone",
           "os": "iOS",
-          "online": true,
+          "online": false,
           "me": false
         },
         {
@@ -310,5 +310,5 @@
       }
     ]
   },
-  "generated": "2026-12-11T17:38:58-05:00"
+  "generated": "2026-12-11T18:39:09-05:00"
 }
