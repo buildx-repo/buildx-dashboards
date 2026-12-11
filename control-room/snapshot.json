@@ -31,10 +31,10 @@
       "errors": []
     },
     "restorenow": {
-      "finished": "2026-12-10 15:47",
-      "files": 9685,
-      "av": 1557,
-      "pending": -1,
+      "finished": "2026-12-11 01:25",
+      "files": 9714,
+      "av": 1554,
+      "pending": 0,
       "errors": []
     },
     "reports": {
@@ -54,17 +54,17 @@
     {
       "name": "RestoreNow-Media-Nightly",
       "state": "Ready",
-      "last": null,
-      "result": 267011,
-      "next": "2026-12-11 01:00",
+      "last": "2026-12-11 01:00",
+      "result": 0,
+      "next": "2026-12-12 01:00",
       "what": "Scans the Restore Now share, updates its index, transcribes new clips"
     },
     {
       "name": "BuildX AI Ingest",
       "state": "Ready",
-      "last": "2026-12-10 21:46",
+      "last": "2026-12-11 01:15",
       "result": 0,
-      "next": "2026-12-11 01:15",
+      "next": "2026-12-12 01:15",
       "what": "Reads AI INGEST emails and files what's attached"
     },
     {
@@ -94,8 +94,8 @@
   ],
   "pc": {
     "disk": {
-      "free_gb": 548,
-      "used_pct": 45.0
+      "free_gb": 546,
+      "used_pct": 45.3
     },
     "apps": [
       {
@@ -111,7 +111,7 @@
         "running": true
       }
     ],
-    "uptime_h": 24.5
+    "uptime_h": 25.5
   },
   "remote": {
     "remote_control": {
@@ -540,5 +540,5 @@
       }
     ]
   },
-  "generated": "2026-12-11T00:38:57-05:00"
+  "generated": "2026-12-11T01:38:58-05:00"
 }
