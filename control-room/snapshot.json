@@ -95,7 +95,7 @@
   "pc": {
     "disk": {
       "free_gb": 546,
-      "used_pct": 45.3
+      "used_pct": 45.2
     },
     "apps": [
       {
@@ -111,7 +111,7 @@
         "running": true
       }
     ],
-    "uptime_h": 25.5
+    "uptime_h": 28.5
   },
   "remote": {
     "remote_control": {
@@ -540,5 +540,5 @@
       }
     ]
   },
-  "generated": "2026-12-11T01:38:58-05:00"
+  "generated": "2026-12-11T04:38:58-05:00"
 }
