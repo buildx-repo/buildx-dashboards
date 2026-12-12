@@ -41,9 +41,9 @@
     {
       "name": "BuildX AI Ingest",
       "state": "Ready",
-      "last": "2026-12-11 01:15",
+      "last": "2026-12-12 01:15",
       "result": 0,
-      "next": "2026-12-12 01:15",
+      "next": "2026-12-13 01:15",
       "what": "Reads AI INGEST emails and files what's attached"
     },
     {
@@ -65,8 +65,8 @@
   ],
   "pc": {
     "disk": {
-      "free_gb": 622,
-      "used_pct": 37.7
+      "free_gb": 621,
+      "used_pct": 37.8
     }
   },
   "state": {
@@ -199,5 +199,5 @@
       }
     ]
   },
-  "generated": "2026-12-12T00:38:58-05:00"
+  "generated": "2026-12-12T01:38:58-05:00"
 }
