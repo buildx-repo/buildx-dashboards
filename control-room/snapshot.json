@@ -94,8 +94,8 @@
   ],
   "pc": {
     "disk": {
-      "free_gb": 557,
-      "used_pct": 44.2
+      "free_gb": 607,
+      "used_pct": 39.1
     },
     "apps": [
       {
@@ -111,7 +111,7 @@
         "running": true
       }
     ],
-    "uptime_h": 11.9
+    "uptime_h": 12.9
   },
   "remote": {
     "remote_control": {
@@ -131,7 +131,7 @@
         {
           "name": "iPhone",
           "os": "iOS",
-          "online": false,
+          "online": true,
           "me": false
         },
         {
@@ -310,5 +310,5 @@
       }
     ]
   },
-  "generated": "2026-12-11T18:39:09-05:00"
+  "generated": "2026-12-11T19:38:58-05:00"
 }
