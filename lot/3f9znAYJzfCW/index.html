@@ -108,9 +108,9 @@ input,select{font-size:16px}               /* stops iPhone zooming into fields *
   <div class="panel form">
     <h2>Test a lead</h2>
     <div class="row2"><div><label>First name</label><input id="fn" value="Kevin"></div><div><label>Last name</label><input id="ln" value="Weldon"></div></div>
-    <label>Email</label><input id="em" type="email" autocomplete="email" placeholder="name@email.com">
-    <label>Phone</label><input id="ph" type="tel" inputmode="tel" autocomplete="tel" placeholder="(781) 555-1234">
-    <label>Street address</label><input id="st" autocomplete="address-line1" enterkeyhint="go" placeholder="123 Main St">
+    <label>Email</label><input id="em" type="email" autocomplete="email" placeholder="[email hidden]">
+    <label>Phone</label><input id="ph" type="tel" inputmode="tel" autocomplete="tel" placeholder="[phone hidden]">
+    <label>Street address</label><input id="st" autocomplete="address-line1" enterkeyhint="go" placeholder="[address hidden]">
     <label>Town</label>
     <select id="tw"></select>
     <button class="go" id="go">Run lot snapshot</button>
@@ -475,7 +475,7 @@ function render(){
   // email preview
   const first=$('fn').value||'there';
   const subj=`Your lot snapshot: ${p.address}, ${p.town}`;
-  $('v-mail').innerHTML=`<div class="mail"><div class="meta"><div><b>To</b>${esc(name)} &lt;${esc($('em').value||'lead@email.com')}&gt;</div><div><b>From</b>John Perry, BuildX</div><div><b>Subject</b>${esc(subj)}</div></div>
+  $('v-mail').innerHTML=`<div class="mail"><div class="meta"><div><b>To</b>${esc(name)} &lt;${esc($('em').value||'[email hidden]')}&gt;</div><div><b>From</b>John Perry, BuildX</div><div><b>Subject</b>${esc(subj)}</div></div>
    <div class="body">Hi ${esc(first)},<br><br>
    Thanks for using our ADU pricing tool. We pulled the public records for your property so you can see where you stand:
    <table><tr><td>Address</td><td><b>${esc(p.address)}, ${esc(p.town)}</b></td></tr>
