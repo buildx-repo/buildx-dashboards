@@ -49,9 +49,9 @@
     {
       "name": "BuildX Bedrock Timelapses",
       "state": "Ready",
-      "last": "2026-12-12 09:00",
+      "last": "2026-12-12 11:00",
       "result": 0,
-      "next": "2026-12-12 11:00",
+      "next": "2026-12-12 14:00",
       "what": "Requests + downloads the weekly Bedrock jobsite timelapses"
     },
     {
@@ -65,8 +65,8 @@
   ],
   "pc": {
     "disk": {
-      "free_gb": 616,
-      "used_pct": 38.3
+      "free_gb": 615,
+      "used_pct": 38.4
     }
   },
   "state": {
@@ -199,5 +199,5 @@
       }
     ]
   },
-  "generated": "2026-12-12T09:39:00-05:00"
+  "generated": "2026-12-12T11:39:32-05:00"
 }
