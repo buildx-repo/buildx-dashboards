@@ -2,27 +2,27 @@
   "scan": {
     "nas": {
       "status": "error",
-      "last_run": "2026-12-17T00:00:59",
+      "last_run": "2026-12-18T00:01:07",
       "stats": {
-        "used_pct": 69.9,
-        "free_tb": 10.35,
-        "files": 76718,
-        "new24": 19
+        "used_pct": 70.2,
+        "free_tb": 10.24,
+        "files": 76734,
+        "new24": 28
       },
       "needs_human": [
         "Needs attention. Details are in the private Control Room."
       ]
     },
     "buildx": {
-      "finished": "2026-12-17 00:00",
+      "finished": "2026-12-18 00:01",
       "elapsed": "1 min",
-      "headline": "No new footage since the last run \u2014 index confirmed current. Deep backfill complete.",
+      "headline": "15 new files (22.2 GB), 0 newly transcribed. Deep backfill complete.",
       "counts": {
-        "new files": "0",
+        "new files": "15",
         "changed": "0",
         "removed": "0",
-        "new GB": "0.0",
-        "clips probed": "0",
+        "new GB": "22.2",
+        "clips probed": "15",
         "transcribed": "0",
         "backfill": "46,286/46,286"
       },
@@ -33,9 +33,9 @@
     {
       "name": "BuildX-Media-Nightly",
       "state": "Ready",
-      "last": "2026-12-17 00:00",
+      "last": "2026-12-18 00:00",
       "result": 0,
-      "next": "2026-12-18 00:00",
+      "next": "2026-12-19 00:00",
       "what": "Scans the BuildX share, updates the media index, runs the NAS health check, opens this window"
     },
     {
@@ -65,8 +65,8 @@
   ],
   "pc": {
     "disk": {
-      "free_gb": 466,
-      "used_pct": 53.3
+      "free_gb": 465,
+      "used_pct": 53.4
     }
   },
   "state": {
@@ -76,9 +76,9 @@
         "display_name": "BuildX.ai NAS Media Agent",
         "role": "Server - footage custodian",
         "status": "error",
-        "last_run": "2026-12-17T00:00:59",
+        "last_run": "2026-12-18T00:01:07",
         "last_result": "report built + emailed",
-        "next_run": "2026-12-18T00:00:00",
+        "next_run": "2026-12-19T00:00:00",
         "message": "Details are in the private Control Room.",
         "needs_human": [
           "Details are in the private Control Room."
@@ -199,5 +199,5 @@
       }
     ]
   },
-  "generated": "2026-12-17T20:38:58-05:00"
+  "generated": "2026-12-18T00:38:58-05:00"
 }
