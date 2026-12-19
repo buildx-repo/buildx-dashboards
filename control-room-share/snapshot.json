@@ -41,9 +41,9 @@
     {
       "name": "BuildX AI Ingest",
       "state": "Ready",
-      "last": "2026-12-18 01:15",
+      "last": "2026-12-19 01:15",
       "result": 0,
-      "next": "2026-12-19 01:15",
+      "next": "2026-12-20 01:15",
       "what": "Reads AI INGEST emails and files what's attached"
     },
     {
@@ -199,5 +199,5 @@
       }
     ]
   },
-  "generated": "2026-12-19T00:38:59-05:00"
+  "generated": "2026-12-19T01:38:58-05:00"
 }
