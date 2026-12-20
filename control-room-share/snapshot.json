@@ -2,19 +2,19 @@
   "scan": {
     "nas": {
       "status": "error",
-      "last_run": "2026-12-19T00:01:01",
+      "last_run": "2026-12-20T00:01:02",
       "stats": {
-        "used_pct": 70.3,
-        "free_tb": 10.24,
+        "used_pct": 69.0,
+        "free_tb": 10.68,
         "files": 76736,
-        "new24": 16
+        "new24": 13
       },
       "needs_human": [
         "Needs attention. Details are in the private Control Room."
       ]
     },
     "buildx": {
-      "finished": "2026-12-19 00:00",
+      "finished": "2026-12-20 00:00",
       "elapsed": "1 min",
       "headline": "No new footage since the last run \u2014 index confirmed current. Deep backfill complete.",
       "counts": {
@@ -33,9 +33,9 @@
     {
       "name": "BuildX-Media-Nightly",
       "state": "Ready",
-      "last": "2026-12-19 00:00",
+      "last": "2026-12-20 00:00",
       "result": 0,
-      "next": "2026-12-20 00:00",
+      "next": "2026-12-21 00:00",
       "what": "Scans the BuildX share, updates the media index, runs the NAS health check, opens this window"
     },
     {
@@ -65,8 +65,8 @@
   ],
   "pc": {
     "disk": {
-      "free_gb": 436,
-      "used_pct": 56.2
+      "free_gb": 435,
+      "used_pct": 56.4
     }
   },
   "state": {
@@ -76,9 +76,9 @@
         "display_name": "BuildX.ai NAS Media Agent",
         "role": "Server - footage custodian",
         "status": "error",
-        "last_run": "2026-12-19T00:01:01",
+        "last_run": "2026-12-20T00:01:02",
         "last_result": "report built + emailed",
-        "next_run": "2026-12-20T00:00:00",
+        "next_run": "2026-12-21T00:00:00",
         "message": "Details are in the private Control Room.",
         "needs_human": [
           "Details are in the private Control Room."
@@ -199,5 +199,5 @@
       }
     ]
   },
-  "generated": "2026-12-19T23:38:58-05:00"
+  "generated": "2026-12-20T00:38:58-05:00"
 }
