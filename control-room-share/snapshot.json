@@ -57,9 +57,9 @@
     {
       "name": "BuildX-Weekly-Jobtread",
       "state": "Ready",
-      "last": "2026-12-07 07:20",
+      "last": "2026-12-21 07:20",
       "result": 0,
-      "next": "2026-12-21 07:20",
+      "next": "2026-12-28 07:20",
       "what": "Pulls the weekly JobTread jobsite content"
     }
   ],
@@ -199,5 +199,5 @@
       }
     ]
   },
-  "generated": "2026-12-21T05:39:00-05:00"
+  "generated": "2026-12-21T07:39:21-05:00"
 }
